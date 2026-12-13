@@ -1,0 +1,16 @@
+# Python cache and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Original uncompressed model (keep locally)
+models/best_classification_model.pkl
+
+# Backup application files
+app backup.py
+app claude.py
